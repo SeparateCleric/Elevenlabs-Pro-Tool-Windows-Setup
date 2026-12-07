@@ -1,0 +1,25 @@
+{
+  "repo": "elevenlabs-pro-tool-windows-setup",
+  "product": "Elevenlabs Pro",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "elevenlabs-pro",
+    "elevenlabs",
+    "elevenlabs-windows",
+    "text-to-speech",
+    "voice-ai",
+    "audio-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Elevenlabs Pro Windows Setup",
+  "preview_image": "banner.png"
+}
